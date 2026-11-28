@@ -1,0 +1,4 @@
+# Hinge Simulator v10.7 PWA — preview
+Upload all files at repository root to a public GitHub repository named hinge-simulator. Settings > Pages > Deploy from a branch > main / (root). Open the published HTTPS URL in Safari, wait for Offline cache ready, then Share > Add to Home Screen. Test in airplane mode. Export JSON before moving from another origin or updating. Existing local saves do not automatically transfer.
+
+Changes: PWA shell, versioned offline cache, icons, update prompt, read-only derived pivot spacing, simulation geometry edit guard, clear gesture state on import. Standalone HTML included. No live browser or iPad tests performed. Remaining mechanical edge cases and touch regressions require UAT. For each release bump cache version. Geometric simulation only, not structural certification.
